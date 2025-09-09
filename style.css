@@ -1,0 +1,43 @@
+.essential {
+    color: lightsalmon;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.important {
+    background-color: lightblue;
+    font-size: 16px;
+    padding: 5px;
+}
+
+
+.note {
+    border: 1px solid lightpink;
+}
+
+
+.warning {
+    color: red;
+}
+
+
+#page-header {
+    background-color: lightgreen;
+    padding: 5px;
+
+}
+
+#recipes {
+    background-color: lightskyblue;
+    text-align: center;
+}
+
+#page-footer {
+    border-top: 1px lightcoral;
+    background-color: forestgreen;
+}
+
+body {
+    background-color: rebeccapurple;
+}
